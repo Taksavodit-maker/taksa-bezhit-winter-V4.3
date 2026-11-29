@@ -1,0 +1,19 @@
+{
+  "name": "Такса бежит — зимняя версия v6",
+  "short_name": "Такса бежит",
+  "description": "Зимняя тестовая версия игры про таксу",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eaf8ff",
+  "theme_color": "#9edcf4",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
